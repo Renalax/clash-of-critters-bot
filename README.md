@@ -18,11 +18,11 @@ CritterPilot is a bot that plays Clash of Critters on your PC, inside BlueStacks
 | | |
 |---|---|
 | **Campaign** | Available, with lineups for 5,800 stages |
+| **Dojo** | Available, with lineups for every stage up to the new Dojo 8 |
 | **Zobo Shooter** | Available |
-| **Dojo** | In the next version, up to the new Dojo 8 |
-| **Fishing Contest** | In the next version |
-| **Cozy Farm** | In the next version |
+| **Cozy Farm** | Available |
 | **Boss Challenge** | Coming soon |
+| **Fishing Contest** | Being tested |
 | **Treasure Hunt, Raft Race, Artifact Adventure** | In progress |
 | **Goldrush: joining your teammates' rallies** | In progress |
 
